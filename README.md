@@ -11,3 +11,7 @@ No CI. Run whatever is in `scripts/` locally.
 Defaults live in `config.json` when that file exists.
 
 Updated 14.
+
+## Notes
+
+Timeouts are in milliseconds.
