@@ -15,3 +15,5 @@ Updated 14.
 ## Notes
 
 Timeouts are in milliseconds.
+
+Updated 18.
