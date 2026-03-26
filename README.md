@@ -17,3 +17,7 @@ Updated 14.
 Timeouts are in milliseconds.
 
 Updated 18.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
